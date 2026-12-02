@@ -1,0 +1,17 @@
+# Binaries and test outputs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace & vendor files
+go.work
+vendor/
+
+# IDE and environment files
+.idea/
+.vscode/
+.env
